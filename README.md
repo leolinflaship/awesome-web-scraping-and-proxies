@@ -1,0 +1,51 @@
+# Awesome Web Scraping & Proxy Engineering Tools
+
+A clean, affiliate-free curated list of open-source web scraping frameworks, headless/stealth browsers, HTTP clients, and proxy diagnostic tools.
+
+## Contents
+
+- [Python Scraping Frameworks](#python-scraping-frameworks)
+- [JavaScript / TypeScript Scraping](#javascript--typescript-scraping)
+- [Stealth & Antidetect Automation](#stealth--antidetect-automation)
+- [Proxy Testing, Diagnostics & Management](#proxy-testing-diagnostics--management)
+- [Residential Proxy Networks](#residential-proxy-networks)
+- [Integration Guides](#integration-guides)
+
+## Python Scraping Frameworks
+
+- [Scrapy](https://github.com/scrapy/scrapy) — Fast high-level web crawling & scraping framework for Python.
+- [curl_cffi](https://github.com/lexiforest/curl_cffi) — Python binding for curl-impersonate supporting browser TLS/JA3 & HTTP/2 fingerprints.
+- [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/) — Classic HTML/XML parser for Python.
+- [Selectolax](https://github.com/rushter/selectolax) — Ultra-fast HTML5 parser using Modest and Lexbor engines.
+- [serp-geo-rank-tracker](https://github.com/voltYazilim/serp-geo-rank-tracker) — Multi-country & city-targeted localized page and SERP verifier.
+
+## JavaScript / TypeScript Scraping
+
+- [Crawlee](https://github.com/apify/crawlee) — Reliable web scraping and browser automation library for Node.js.
+- [Playwright](https://github.com/microsoft/playwright) — Cross-browser automation for Chromium, Firefox, and WebKit.
+- [Puppeteer](https://github.com/puppeteer/puppeteer) — Node.js API to control Chrome/Chromium over DevTools Protocol.
+- [Cheerio](https://github.com/cheeriojs/cheerio) — Fast, flexible jQuery-style HTML parser for Node.js.
+- [playwright-residential-proxy-starter](https://github.com/voltYazilim/playwright-residential-proxy-starter) — Sticky/rotating Playwright & Scrapy templates with 60–80% media bandwidth blocking.
+
+## Stealth & Antidetect Automation
+
+- [nodriver](https://github.com/ultrafunkamsterdam/nodriver) — Async CDP-native Chromium automation without Selenium/WebDriver flags.
+- [Camoufox](https://github.com/daijro/camoufox) — Open-source anti-detect Firefox build with C++-level fingerprint spoofing.
+- [nodriver-stealth-scraper](https://github.com/voltYazilim/nodriver-stealth-scraper) — Geo-aligned stealth Playwright/nodriver starter with WebRTC leak protection.
+- [antidetect-proxy-manager](https://github.com/voltYazilim/antidetect-proxy-manager) — Bulk unique-session sticky SOCKS5 list generator for AdsPower, Dolphin Anty, GoLogin & Multilogin.
+
+## Proxy Testing, Diagnostics & Management
+
+- [proxy-checker-cli](https://github.com/voltYazilim/proxy-checker-cli) — Concurrent Python & Node.js HTTP(S)/SOCKS5 proxy checker and latency tester.
+- [HasProxy Online Proxy Checker](https://hasproxy.com/en/tools/proxy-checker) — Free browser-based bulk checker (up to 200 proxies, no login).
+- [HasProxy HTTP Header Leak Checker](https://hasproxy.com/en/tools/header-checker) — Inspect proxy anonymity and forwarded header leaks.
+- [HasProxy IP Rotation Test](https://hasproxy.com/en/tools/rotation-test) — Verify rotating vs sticky IP sessions.
+- [HasProxy IP & ASN Lookup](https://hasproxy.com/en/tools/ip-lookup) — Check ASN, ISP, geolocation, and IP type.
+
+## Residential Proxy Networks
+
+- [HasProxy](https://hasproxy.com) — Residential & Unlimited Residential proxies across 195+ countries, HTTP(S) & SOCKS5, never-expiring GB starting at $1/GB, card & crypto checkout.
+
+## Integration Guides
+
+- [Playwright Proxy Setup](https://hasproxy.com/en/integrations/playwright) · [Scrapy Middleware](https://hasproxy.com/en/integrations/scrapy) · [AdsPower](https://hasproxy.com/en/integrations/adspower) · [Dolphin Anty](https://hasproxy.com/en/integrations/dolphin-anty) · [GoLogin](https://hasproxy.com/en/integrations/gologin) · [Multilogin](https://hasproxy.com/en/integrations/multilogin)
