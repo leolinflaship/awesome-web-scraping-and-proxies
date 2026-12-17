@@ -32,10 +32,11 @@ A clean, affiliate-free curated list of open-source web scraping frameworks, hea
 - [nodriver](https://github.com/ultrafunkamsterdam/nodriver) — Async CDP-native Chromium automation without Selenium/WebDriver flags.
 - [Camoufox](https://github.com/daijro/camoufox) — Open-source anti-detect Firefox build with C++-level fingerprint spoofing.
 - [nodriver-stealth-scraper](https://github.com/voltYazilim/nodriver-stealth-scraper) — Geo-aligned stealth Playwright/nodriver starter with WebRTC leak protection.
-- [antidetect-proxy-manager](https://github.com/voltYazilim/antidetect-proxy-manager) — Bulk unique-session sticky SOCKS5 list generator for AdsPower, Dolphin Anty, GoLogin & Multilogin.
+- [antidetect-proxy-manager](https://github.com/voltYazilim/antidetect-proxy-manager) — Bulk unique-session sticky SOCKS5 list generator for Octo Browser, AdsPower, Dolphin{anty}, GoLogin & Multilogin.
 
 ## Proxy Testing, Diagnostics & Management
 
+- [socks5-udp-checker](https://github.com/voltYazilim/socks5-udp-checker) — Zero-dependency RFC 1928 SOCKS5 TCP + UDP proxy checker (WebRTC STUN `:19302`, QUIC/HTTP3 `:443`, UDP DNS `:53`).
 - [proxy-checker-cli](https://github.com/voltYazilim/proxy-checker-cli) — Concurrent Python & Node.js HTTP(S)/SOCKS5 proxy checker and latency tester.
 - [HasProxy Online Proxy Checker](https://hasproxy.com/en/tools/proxy-checker) — Free browser-based bulk checker (up to 200 proxies, no login).
 - [HasProxy HTTP Header Leak Checker](https://hasproxy.com/en/tools/header-checker) — Inspect proxy anonymity and forwarded header leaks.
@@ -44,8 +45,8 @@ A clean, affiliate-free curated list of open-source web scraping frameworks, hea
 
 ## Residential Proxy Networks
 
-- [HasProxy](https://hasproxy.com) — Residential & Unlimited Residential proxies across 195+ countries, HTTP(S) & SOCKS5, never-expiring GB starting at $1/GB, card & crypto checkout.
+- [HasProxy](https://hasproxy.com) — Residential (`$1/GB`, SOCKS5 UDP + US state/city/ASN), Premium Residential (`$3/GB`, 60M+ pool, up to 7-day sticky), and Unlimited Residential (`5 Mbps–1 Gbps`, SOCKS5 UDP on `:32123`), never-expiring GB, no KYC, card & crypto (+5% bonus).
 
 ## Integration Guides
 
-- [Playwright Proxy Setup](https://hasproxy.com/en/integrations/playwright) · [Scrapy Middleware](https://hasproxy.com/en/integrations/scrapy) · [AdsPower](https://hasproxy.com/en/integrations/adspower) · [Dolphin Anty](https://hasproxy.com/en/integrations/dolphin-anty) · [GoLogin](https://hasproxy.com/en/integrations/gologin) · [Multilogin](https://hasproxy.com/en/integrations/multilogin)
+- [Octo Browser](https://hasproxy.com/en/integrations/octo-browser) · [Nodriver](https://hasproxy.com/en/integrations/nodriver) · [Playwright](https://hasproxy.com/en/integrations/playwright) · [Scrapy](https://hasproxy.com/en/integrations/scrapy) · [AdsPower](https://hasproxy.com/en/integrations/adspower) · [Dolphin{anty}](https://hasproxy.com/en/integrations/dolphin-anty) · [GoLogin](https://hasproxy.com/en/integrations/gologin) · [Multilogin](https://hasproxy.com/en/integrations/multilogin) · [SOCKS5 UDP & Protocols Reference](https://hasproxy.com/en/protocols)
