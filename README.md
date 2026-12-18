@@ -36,6 +36,11 @@ A clean, affiliate-free curated list of open-source web scraping frameworks, hea
 
 ## Proxy Testing, Diagnostics & Management
 
+- [HasProxy Globe IP Changer](https://github.com/voltYazilim/globe-ip-changer-extension) — Open-source Chrome & Firefox MV3 proxy switcher with interactive 3D Earth globe, 200+ countries, sticky sessions, auto port rotation, and WebRTC leak guard.
+- [HasProxy Switcher & WebRTC Guard](https://github.com/voltYazilim/hasproxy-browser-extension) — Multi-profile Chrome/Edge/Firefox MV3 HTTP(S)/SOCKS5 switcher ([Firefox AMO](https://addons.mozilla.org/en-US/firefox/addon/hasproxy-switcher-webrtc-guard/)).
+- [HasProxy MCP Server](https://github.com/voltYazilim/hasproxy-mcp) — Zero-dependency stdio MCP server (`npx -y hasproxy-mcp`, [Verified Official on Glama.ai](https://glama.ai/mcp/servers/voltYazilim/hasproxy-mcp)) for Claude Desktop and Cursor.
+- [proxy-string-kit](https://github.com/voltYazilim/proxy-string-kit) ([JS/TS](https://github.com/voltYazilim/proxy-string-kit-js)) — Zero-dependency Python & Node.js proxy format parser, normalizer, and geo/sticky generator.
+
 - [socks5-udp-checker](https://github.com/voltYazilim/socks5-udp-checker) — Zero-dependency RFC 1928 SOCKS5 TCP + UDP proxy checker (WebRTC STUN `:19302`, QUIC/HTTP3 `:443`, UDP DNS `:53`).
 - [proxy-checker-cli](https://github.com/voltYazilim/proxy-checker-cli) — Concurrent Python & Node.js HTTP(S)/SOCKS5 proxy checker and latency tester.
 - [HasProxy Online Proxy Checker](https://hasproxy.com/en/tools/proxy-checker) — Free browser-based bulk checker (up to 200 proxies, no login).
